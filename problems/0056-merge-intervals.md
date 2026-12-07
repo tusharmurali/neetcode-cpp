@@ -170,7 +170,9 @@ public:
 **Complexity**
 
 - Time complexity: $O(n + m)$
-- Space complexity: $O(n)$
+- Space complexity:
+    - $O(m)$ extra space.
+    - $O(n)$ space for the output list.
 
 > Where $n$ is the length of the array and $m$ is the maximum start value among all the intervals.
 
